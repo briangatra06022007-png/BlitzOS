@@ -1,0 +1,9 @@
+[Unit]
+Description=BlitzOS Boot Token & Info Service
+After=network.target
+[Service]
+Type=oneshot
+ExecStart=/usr/local/bin/blitzos-boot.sh
+RemainAfterExit=yes
+[Install]
+WantedBy=multi-user.target
