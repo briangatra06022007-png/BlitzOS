@@ -1,0 +1,4 @@
+config BR2_PACKAGE_BLITZLOG
+bool "blitzlog"
+help
+Kernel character device ring buffer log (/dev/blitzlog) untuk BlitzOS.
