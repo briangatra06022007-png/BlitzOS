@@ -1,0 +1,20 @@
+- empat | 2026-12-21 | config(tahap2): aktifkan systemd dan paket server web/file
+- Alda ardianti | 2026-12-21 | feat(tahap2): tambah driver karakter ring buffer blitzlog
+- Musdalifa Tandi Abang | 2026-12-21 | config(tahap2): simpan blitzos_defconfig dasar dan catatan pangkas kernel
+- Rezky Aditya Putra | 2026-12-21 | feat(tahap2): tambah skrip run.sh untuk boot QEMU ARM64
+- Febrian Gatra Esau | 2026-12-21 | build(tahap2): tambah Makefile, Config.in, dan blitzlog.mk untuk Buildroot
+- La Ode Farhad Zayyad Dhamari | 2026-12-21 | test(tahap2): tambah program uji user space test_blitzlog
+- Radi Attabrani | 2026-12-21 | feat(tahap2): tambah overlay hostname, banner token, dan service systemd
+- Kresentya22 | 2026-12-21 | docs(tahap2): tambah catatan versi Buildroot LTS dan cache sumber
+- Febrian Gatra Esau | 2026-12-21 | chore(tahap2): inisialisasi struktur folder tahap2 dan README
+- ode | 2026-11-23 | feat: tambahkan aset wallpaper dan logo BlitzOS
+- Radi Attabrani | 2026-11-30 | feat(tahap1): tambah aset wallpaper BlitzOS
+- Radi Attabrani | 2026-11-30 | feat(tahap1): tambah konfigurasi wallpaper xfce dan lightdm greeter BlitzOS
+- Ayla Putri Arlini | 2026-11-25 | docs(tahap1): tambah catatan eksekusi cubic dan hasil build BlitzOS.iso
+- Alda ardianti | 2026-11-25 | feat(tahap1): tambah konfigurasi tema Plymouth BlitzOS
+- Rezky Aditya Putra | 2026-11-25 | feat(tahap1): tambah skrip first-login dan autostart desktop entry
+- Musdalifa Tandi Abang | 2026-11-25 | docs(tahap1): tambah catatan instalasi XFCE dan LightDM
+- ASRIL | 2026-11-25 | docs(tahap1): tambah daftar 10 paket utama dan alasan pemilihannya
+- Kresentya Ayu Tandiallak | 2026-11-25 | feat(tahap1): tambah konfigurasi sesi XFCE dan live autologin LightDM
+- Febrian Gatra Esau | 2026-11-25 | chore: inisialisasi struktur folder tahap 1 BlitzOS
+- briangatra06022007-png | 2026-11-23 | Initial commit
